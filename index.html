@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#180d2b">
+<title>Happy Birthday Jackie! 🎂</title>
+<style>
+:root{--pink:#ff4fa3;--gold:#ffd166;--ink:#180d2b;--cream:#fff8ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+button{font:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 20px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 15%,#67318b 0,#2b1746 42%,#180d2b 78%)}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.28;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:35px 35px}
+.hero-inner{max-width:850px}
+.eyebrow{display:inline-block;border:1px solid #ffffff55;border-radius:99px;padding:8px 15px;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;background:#ffffff12}
+h1{font-size:clamp(3.4rem,12vw,8rem);line-height:.88;margin:25px 0 18px;letter-spacing:-.075em}
+h1 span{display:block;color:var(--gold);text-shadow:0 7px 0 #a64a72}
+.lead{font-size:clamp(1rem,2.5vw,1.3rem);color:#f4dff8;max-width:600px;margin:0 auto 28px}
+.cta,.sound{border:0;border-radius:999px;padding:14px 22px;font-weight:800;cursor:pointer;transition:.2s}
+.cta{background:var(--gold);color:#261333;box-shadow:0 8px 0 #b66d43}
+.cta:hover,.sound:hover{transform:translateY(-3px)}
+.sound{position:fixed;z-index:5;right:15px;top:15px;background:#ffffffed;color:#281238;box-shadow:0 5px 20px #0004}
+.scroll{margin-top:55px;font-size:.8rem;opacity:.7}
+section{padding:85px 20px}
+.wrap{max-width:1050px;margin:auto}
+.section-kicker{text-transform:uppercase;letter-spacing:.16em;color:var(--gold);font-size:.75rem;font-weight:800}
+h2{font-size:clamp(2.2rem,6vw,4rem);line-height:1;margin:12px 0 18px;letter-spacing:-.05em}
+.intro{color:#e4d5ed;max-width:650px;line-height:1.7}
+.gallery{background:var(--cream);color:var(--ink)}
+.gallery .intro{color:#63566b}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:35px}
+.photo{margin:0;position:relative;overflow:hidden;border-radius:18px;background:#e8d9e9;aspect-ratio:3/4;box-shadow:0 12px 30px #28123818}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.photo:hover img{transform:scale(1.06)}
+.photo figcaption{position:absolute;bottom:0;left:0;right:0;padding:30px 12px 12px;color:white;font-weight:800;background:linear-gradient(transparent,#160c22b8)}
+.memory{background:linear-gradient(135deg,#2b1746,#4c205b)}
+.video-box{margin-top:30px;border:1px solid #ffffff30;border-radius:24px;overflow:hidden;background:#10091a;box-shadow:0 20px 60px #0005}
+video{display:block;width:100%;max-height:650px;background:#10091a}
+.video-note{padding:12px 16px;color:#dfcce8;font-size:.9rem}
+.message{background:#fff0f7;color:#291438;text-align:center}
+.message-card{max-width:760px;margin:28px auto 0;padding:clamp(25px,6vw,55px);border-radius:26px;background:white;box-shadow:0 20px 60px #3a17401c;transform:rotate(-1deg)}
+.message-card p{font-size:clamp(1.1rem,2.5vw,1.4rem);line-height:1.8}
+.signature{font-weight:900;color:#d92d82;font-size:1.25rem}
+.final{min-height:55vh;display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse at center,#5c286b,#180d2b 70%)}
+.final h2{font-size:clamp(3rem,9vw,6rem);color:var(--gold)}
+footer{text-align:center;padding:20px;color:#bda9ca;font-size:.8rem}
+.confetti{position:fixed;top:-20px;z-index:8;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}
+@media(max-width:700px){.photos{grid-template-columns:repeat(2,1fr)}.photo{aspect-ratio:4/5}.sound{font-size:.8rem;padding:10px 13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<audio id="birthdaySong" src="1.mp3" loop preload="auto"></audio>
+<button class="sound" id="soundButton" type="button">♫ Turn the music on</button>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="eyebrow">A very important day • Warning: excessive happiness</div>
+    <h1>HAPPY <span>BIRTHDAY, JACKIE!</span></h1>
+    <p class="lead">Jackie, today the universe decided to show off… and honestly, it did a pretty good job. 🥳</p>
+    <button class="cta" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Open your birthday surprise ✨</button>
+    <div class="scroll">SCROLL DOWN — THE FUN IS THIS WAY ↓</div>
+  </div>
+</header>
+
+<section class="gallery" id="memories">
+ <div class="wrap">
+  <div class="section-kicker">The photo evidence 📸</div>
+  <h2>Too fabulous for one photo.</h2>
+  <p class="intro">Four pictures. Countless memories. And absolutely no proof that you know how to behave in public. 😂</p>
+  <div class="photos">
+   <figure class="photo"><img src="1.jpg" alt="Birthday memory photo one"><figcaption>Certified iconic ✨</figcaption></figure>
+   <figure class="photo"><img src="2.jpg" alt="Birthday memory photo two"><figcaption>Main character energy 😎</figcaption></figure>
+   <figure class="photo"><img src="3.jpg" alt="Birthday memory photo three"><figcaption>Too much sauce 🔥</figcaption></figure>
+   <figure class="photo"><img src="4.jpg" alt="Birthday memory photo four"><figcaption>Still not acting your age 🤣</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="memory">
+ <div class="wrap">
+  <div class="section-kicker">A little birthday cinema 🎬</div>
+  <h2>Roll the memories!</h2>
+  <p class="intro">Grab your popcorn. This production had a budget of love, laughter and probably 47 retakes.</p>
+  <div class="video-box">
+   <video src="1.mp4" controls playsinline preload="metadata" poster="1.jpg"></video>
+   <div class="video-note">If the video doesn't start, tap play. The director is very demanding.</div>
+  </div>
+ </div>
+</section>
+
+<section class="message">
+ <div class="wrap">
+  <div class="section-kicker">A message from the heart 💌</div>
+  <h2>Okay, jokes aside…</h2>
+  <div class="message-card">
+   <p>May your new year be full of big wins, genuine smiles, good health, unexpected blessings and people who bring out the best in you.</p>
+   <p>Keep being wonderfully, ridiculously YOU. Never stop dreaming, laughing, growing and making memories. The world is brighter with you in it.</p>
+   <p>And remember: calories don't count on birthdays, embarrassing dance moves are legally protected, and you are officially allowed to have cake for breakfast. 🎂</p>
+   <div class="signature">Have the BEST birthday ever, Jackie! ❤️</div>
+  </div>
+ </div>
+</section>
+
+
+<section class="message" id="make-a-wish">
+ <div class="wrap">
+  <div class="section-kicker">Your turn, Jackie ✍️</div>
+  <h2>Write your birthday wish!</h2>
+  <p class="intro" style="margin-left:auto;margin-right:auto;text-align:center;color:#63566b">
+   Close your eyes, think of something wonderful, then write your wish below.
+   The birthday magic is listening. ✨
+  </p>
+  <div class="message-card" style="transform:none;text-align:left">
+   <label for="jackieWish" style="display:block;font-weight:800;margin-bottom:12px">Dear birthday universe, my wish is…</label>
+   <textarea id="jackieWish" rows="5" placeholder="I wish for..." style="width:100%;resize:vertical;border:2px solid #ead9e8;border-radius:14px;padding:15px;font:inherit;line-height:1.5;color:#291438;background:#fff9fd;outline-color:#d92d82"></textarea>
+   <button class="cta" id="wishButton" type="button" style="margin-top:16px">Make my wish 🌟</button>
+   <p id="wishThanks" aria-live="polite" style="display:none;color:#b51d6c;font-weight:800;margin-bottom:0"></p>
+   <p style="font-size:.82rem;color:#76677c;margin-bottom:0">Your wish stays on this page while it is open. Make it count! 💖</p>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div>
+  <div class="section-kicker">One last thing…</div>
+  <h2>MAKE A WISH! 🌟</h2>
+  <p>Then go out there and make this year unforgettable.</p>
+  <button class="cta" id="partyButton">One more celebration! 🎉</button>
+ </div>
+</section>
+<footer>Made with love, laughter & a suspicious amount of cake. © Birthday VIP</footer>
+
+<script>
+const song=document.getElementById('birthdaySong');
+const soundButton=document.getElementById('soundButton');
+async function playSong(){
+  try{await song.play();soundButton.textContent='♫ Music is on — tap to pause';}
+  catch(e){soundButton.textContent='♫ Tap to play the birthday song';}
+}
+soundButton.addEventListener('click',async()=>{
+  if(song.paused){await playSong();}else{song.pause();soundButton.textContent='♫ Music is paused — tap to play';}
+});
+// Browsers often block sound autoplay until the visitor interacts.
+// Try once on load, then start after the first interaction if blocked.
+window.addEventListener('load',playSong);
+document.addEventListener('pointerdown',()=>{if(song.paused)playSong();},{once:true});
+function party(){
+  const symbols=['🎉','✨','💖','🎂','🥳','⭐'];
+  for(let i=0;i<55;i++){
+    const bit=document.createElement('div');bit.className='confetti';
+    bit.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    bit.style.left=Math.random()*100+'vw';
+    bit.style.animationDuration=(2.5+Math.random()*3)+'s';
+    bit.style.fontSize=(15+Math.random()*22)+'px';
+    document.body.appendChild(bit);
+    setTimeout(()=>bit.remove(),6000);
+  }
+}
+document.getElementById('partyButton').addEventListener('click',party);
+
+document.getElementById('wishButton').addEventListener('click',()=>{
+  const wish=document.getElementById('jackieWish').value.trim();
+  const thanks=document.getElementById('wishThanks');
+  if(!wish){
+    thanks.style.display='block';
+    thanks.textContent='Write your wish first, Jackie. The magic needs a little message! 💌';
+    return;
+  }
+  thanks.style.display='block';
+  thanks.textContent='Wish made, Jackie! May it come true. ✨💖';
+  party();
+});
+
+</script>
+</body>
+</html>
